@@ -1,0 +1,161 @@
+[BC] Collecting expert rollouts: target=80 SUCCESS episodes (success_only=True)
+[BC] attempts=  10  collected_success= 10/80
+[BC] attempts=  20  collected_success= 19/80
+[BC] attempts=  30  collected_success= 25/80
+[BC] attempts=  40  collected_success= 32/80
+[BC] attempts=  50  collected_success= 41/80
+[BC] attempts=  60  collected_success= 50/80
+[BC] attempts=  70  collected_success= 59/80
+[BC] attempts=  80  collected_success= 69/80
+[BC] attempts=  90  collected_success= 79/80
+[BC] Expert collection finished: success_rate=0.870  (success 80/92 attempts)
+[BC] Epoch 01/25  MSE(mu)=5.549687  MSE(a)=0.174820
+[BC] Epoch 02/25  MSE(mu)=4.748111  MSE(a)=0.101988
+[BC] Epoch 03/25  MSE(mu)=3.743483  MSE(a)=0.026514
+[BC] Epoch 04/25  MSE(mu)=3.036919  MSE(a)=0.005729
+[BC] Epoch 05/25  MSE(mu)=2.777107  MSE(a)=0.002288
+[BC] Epoch 06/25  MSE(mu)=2.701843  MSE(a)=0.001782
+[BC] Epoch 07/25  MSE(mu)=2.687988  MSE(a)=0.001723
+[BC] Epoch 08/25  MSE(mu)=2.676453  MSE(a)=0.001650
+[BC] Epoch 09/25  MSE(mu)=2.674529  MSE(a)=0.001688
+[BC] Epoch 10/25  MSE(mu)=2.683257  MSE(a)=0.001643
+[BC] Epoch 11/25  MSE(mu)=2.680865  MSE(a)=0.001753
+[BC] Epoch 12/25  MSE(mu)=2.682000  MSE(a)=0.001857
+[BC] Epoch 13/25  MSE(mu)=2.680350  MSE(a)=0.001722
+[BC] Epoch 14/25  MSE(mu)=2.680696  MSE(a)=0.001692
+[BC] Epoch 15/25  MSE(mu)=2.674795  MSE(a)=0.001693
+[BC] Epoch 16/25  MSE(mu)=2.677794  MSE(a)=0.001665
+[BC] Epoch 17/25  MSE(mu)=2.679043  MSE(a)=0.001778
+[BC] Epoch 18/25  MSE(mu)=2.675914  MSE(a)=0.001700
+[BC] Epoch 19/25  MSE(mu)=2.681000  MSE(a)=0.001653
+[BC] Epoch 20/25  MSE(mu)=2.687743  MSE(a)=0.001700
+[BC] Epoch 21/25  MSE(mu)=2.684780  MSE(a)=0.001649
+[BC] Epoch 22/25  MSE(mu)=2.679040  MSE(a)=0.001660
+[BC] Epoch 23/25  MSE(mu)=2.675155  MSE(a)=0.001725
+[BC] Epoch 24/25  MSE(mu)=2.683368  MSE(a)=0.001696
+[BC] Epoch 25/25  MSE(mu)=2.690556  MSE(a)=0.001636
+[BC] Sanity check SR (curr cfg):   0.800
+[BC] Sanity check SR (target cfg): 0.850
+Update 0001/3000 [CRITIC-ONLY] | SR(train)=1.000 | SR(target_eval)=0.840 | best_SR(target)=0.840 | EvalRet(target)=187.5 | EvalDV(target)=0.89 | Return=200.96 | Len=225.6 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0025/3000 [CRITIC-ONLY] | SR(train)=0.900 | SR(target_eval)=0.900 | best_SR(target)=0.900 | EvalRet(target)=192.0 | EvalDV(target)=0.87 | Return=196.05 | Len=242.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0050/3000 [CRITIC-ONLY] | SR(train)=0.820 | SR(target_eval)=0.880 | best_SR(target)=0.900 | EvalRet(target)=189.7 | EvalDV(target)=0.88 | Return=190.13 | Len=246.8 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0075/3000 [CRITIC-ONLY] | SR(train)=0.840 | SR(target_eval)=0.800 | best_SR(target)=0.900 | EvalRet(target)=180.0 | EvalDV(target)=0.87 | Return=190.81 | Len=244.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0100/3000 [CRITIC-ONLY] | SR(train)=0.880 | SR(target_eval)=0.820 | best_SR(target)=0.900 | EvalRet(target)=184.5 | EvalDV(target)=0.88 | Return=190.41 | Len=236.9 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0125/3000 [CRITIC-ONLY] | SR(train)=0.900 | SR(target_eval)=0.880 | best_SR(target)=0.900 | EvalRet(target)=196.5 | EvalDV(target)=0.97 | Return=193.96 | Len=232.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0150/3000 [CRITIC-ONLY] | SR(train)=0.820 | SR(target_eval)=0.860 | best_SR(target)=0.900 | EvalRet(target)=194.3 | EvalDV(target)=0.98 | Return=188.78 | Len=246.3 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0175/3000 [CRITIC-ONLY] | SR(train)=0.860 | SR(target_eval)=0.860 | best_SR(target)=0.900 | EvalRet(target)=192.4 | EvalDV(target)=0.94 | Return=191.84 | Len=241.0 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0200/3000 [CRITIC-ONLY] | SR(train)=0.860 | SR(target_eval)=0.860 | best_SR(target)=0.900 | EvalRet(target)=190.2 | EvalDV(target)=0.92 | Return=189.68 | Len=236.3 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0225/3000 [CRITIC-ONLY] | SR(train)=0.780 | SR(target_eval)=0.840 | best_SR(target)=0.900 | EvalRet(target)=190.1 | EvalDV(target)=0.95 | Return=183.60 | Len=243.8 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0250/3000 [CRITIC-ONLY] | SR(train)=0.780 | SR(target_eval)=0.840 | best_SR(target)=0.900 | EvalRet(target)=193.1 | EvalDV(target)=0.98 | Return=181.14 | Len=246.1 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0275/3000 [CRITIC-ONLY] | SR(train)=0.680 | SR(target_eval)=0.860 | best_SR(target)=0.900 | EvalRet(target)=192.8 | EvalDV(target)=0.94 | Return=176.17 | Len=253.9 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0300/3000 [CRITIC-ONLY] | SR(train)=0.900 | SR(target_eval)=0.860 | best_SR(target)=0.900 | EvalRet(target)=193.4 | EvalDV(target)=0.95 | Return=195.60 | Len=242.4 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0325/3000 [CRITIC-ONLY] | SR(train)=0.780 | SR(target_eval)=0.860 | best_SR(target)=0.900 | EvalRet(target)=193.6 | EvalDV(target)=0.96 | Return=183.55 | Len=245.2 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0350/3000 [CRITIC-ONLY] | SR(train)=0.800 | SR(target_eval)=0.920 | best_SR(target)=0.920 | EvalRet(target)=198.4 | EvalDV(target)=0.93 | Return=182.98 | Len=239.2 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0375/3000 [CRITIC-ONLY] | SR(train)=0.780 | SR(target_eval)=0.900 | best_SR(target)=0.920 | EvalRet(target)=197.3 | EvalDV(target)=0.94 | Return=182.48 | Len=245.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0400/3000 [CRITIC-ONLY] | SR(train)=0.780 | SR(target_eval)=0.840 | best_SR(target)=0.920 | EvalRet(target)=188.9 | EvalDV(target)=0.93 | Return=182.62 | Len=246.3 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0425/3000 [PPO]         | SR(train)=0.840 | SR(target_eval)=0.740 | best_SR(target)=0.920 | EvalRet(target)=178.0 | EvalDV(target)=0.93 | Return=187.22 | Len=242.6 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0450/3000 [PPO]         | SR(train)=0.840 | SR(target_eval)=0.840 | best_SR(target)=0.920 | EvalRet(target)=187.6 | EvalDV(target)=0.92 | Return=185.25 | Len=239.8 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0475/3000 [PPO]         | SR(train)=0.900 | SR(target_eval)=0.920 | best_SR(target)=0.920 | EvalRet(target)=194.3 | EvalDV(target)=0.89 | Return=192.99 | Len=238.2 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0500/3000 [PPO]         | SR(train)=0.540 | SR(target_eval)=0.780 | best_SR(target)=0.920 | EvalRet(target)=183.2 | EvalDV(target)=0.93 | Return=158.97 | Len=265.5 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0525/3000 [PPO]         | SR(train)=0.640 | SR(target_eval)=0.860 | best_SR(target)=0.920 | EvalRet(target)=191.8 | EvalDV(target)=0.91 | Return=166.98 | Len=258.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0550/3000 [PPO]         | SR(train)=0.500 | SR(target_eval)=0.760 | best_SR(target)=0.920 | EvalRet(target)=176.6 | EvalDV(target)=0.89 | Return=151.60 | Len=262.6 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0575/3000 [PPO]         | SR(train)=0.740 | SR(target_eval)=0.740 | best_SR(target)=0.920 | EvalRet(target)=173.7 | EvalDV(target)=0.90 | Return=175.53 | Len=251.4 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0600/3000 [PPO]         | SR(train)=0.700 | SR(target_eval)=0.620 | best_SR(target)=0.920 | EvalRet(target)=166.7 | EvalDV(target)=0.95 | Return=177.71 | Len=260.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0625/3000 [PPO]         | SR(train)=0.700 | SR(target_eval)=0.740 | best_SR(target)=0.920 | EvalRet(target)=176.4 | EvalDV(target)=0.91 | Return=175.81 | Len=255.4 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0650/3000 [PPO]         | SR(train)=0.800 | SR(target_eval)=0.900 | best_SR(target)=0.920 | EvalRet(target)=191.2 | EvalDV(target)=0.88 | Return=183.15 | Len=246.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0675/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.920 | best_SR(target)=0.920 | EvalRet(target)=197.4 | EvalDV(target)=0.93 | Return=183.99 | Len=251.8 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0700/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.860 | best_SR(target)=0.920 | EvalRet(target)=191.2 | EvalDV(target)=0.94 | Return=179.98 | Len=242.9 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0725/3000 [PPO]         | SR(train)=0.820 | SR(target_eval)=0.900 | best_SR(target)=0.920 | EvalRet(target)=198.0 | EvalDV(target)=0.94 | Return=184.81 | Len=243.2 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0750/3000 [PPO]         | SR(train)=0.580 | SR(target_eval)=0.580 | best_SR(target)=0.920 | EvalRet(target)=165.2 | EvalDV(target)=0.98 | Return=162.17 | Len=264.4 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0775/3000 [PPO]         | SR(train)=0.500 | SR(target_eval)=0.500 | best_SR(target)=0.920 | EvalRet(target)=153.6 | EvalDV(target)=0.98 | Return=152.28 | Len=267.0 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0800/3000 [PPO]         | SR(train)=0.620 | SR(target_eval)=0.640 | best_SR(target)=0.920 | EvalRet(target)=170.1 | EvalDV(target)=0.99 | Return=164.50 | Len=253.6 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0825/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.700 | best_SR(target)=0.920 | EvalRet(target)=178.7 | EvalDV(target)=1.00 | Return=181.31 | Len=252.0 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0850/3000 [PPO]         | SR(train)=0.700 | SR(target_eval)=0.760 | best_SR(target)=0.920 | EvalRet(target)=182.8 | EvalDV(target)=0.97 | Return=174.65 | Len=251.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0875/3000 [PPO]         | SR(train)=0.840 | SR(target_eval)=0.860 | best_SR(target)=0.920 | EvalRet(target)=188.6 | EvalDV(target)=0.89 | Return=191.46 | Len=250.8 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0900/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.800 | best_SR(target)=0.920 | EvalRet(target)=182.0 | EvalDV(target)=0.90 | Return=182.24 | Len=247.0 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0925/3000 [PPO]         | SR(train)=0.660 | SR(target_eval)=0.720 | best_SR(target)=0.920 | EvalRet(target)=176.4 | EvalDV(target)=0.97 | Return=174.61 | Len=258.9 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0950/3000 [PPO]         | SR(train)=0.680 | SR(target_eval)=0.860 | best_SR(target)=0.920 | EvalRet(target)=191.2 | EvalDV(target)=0.94 | Return=173.50 | Len=253.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 0975/3000 [PPO]         | SR(train)=0.840 | SR(target_eval)=0.820 | best_SR(target)=0.920 | EvalRet(target)=184.5 | EvalDV(target)=0.90 | Return=186.98 | Len=245.3 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1000/3000 [PPO]         | SR(train)=0.860 | SR(target_eval)=0.960 | best_SR(target)=0.960 | EvalRet(target)=197.6 | EvalDV(target)=0.86 | Return=194.53 | Len=247.5 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1025/3000 [PPO]         | SR(train)=0.860 | SR(target_eval)=0.900 | best_SR(target)=0.960 | EvalRet(target)=196.6 | EvalDV(target)=0.93 | Return=192.34 | Len=245.0 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1050/3000 [PPO]         | SR(train)=0.580 | SR(target_eval)=0.700 | best_SR(target)=0.960 | EvalRet(target)=178.3 | EvalDV(target)=0.97 | Return=163.29 | Len=266.0 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1075/3000 [PPO]         | SR(train)=0.700 | SR(target_eval)=0.740 | best_SR(target)=0.960 | EvalRet(target)=179.5 | EvalDV(target)=0.93 | Return=173.97 | Len=253.6 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1100/3000 [PPO]         | SR(train)=0.600 | SR(target_eval)=0.640 | best_SR(target)=0.960 | EvalRet(target)=168.3 | EvalDV(target)=0.94 | Return=165.94 | Len=264.1 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1125/3000 [PPO]         | SR(train)=0.740 | SR(target_eval)=0.840 | best_SR(target)=0.960 | EvalRet(target)=189.8 | EvalDV(target)=0.95 | Return=177.84 | Len=248.2 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1150/3000 [PPO]         | SR(train)=0.840 | SR(target_eval)=0.800 | best_SR(target)=0.960 | EvalRet(target)=185.4 | EvalDV(target)=0.94 | Return=189.20 | Len=252.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1175/3000 [PPO]         | SR(train)=0.720 | SR(target_eval)=0.800 | best_SR(target)=0.960 | EvalRet(target)=183.2 | EvalDV(target)=0.92 | Return=181.29 | Len=257.5 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1200/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.760 | best_SR(target)=0.960 | EvalRet(target)=182.4 | EvalDV(target)=0.97 | Return=183.62 | Len=254.1 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1225/3000 [PPO]         | SR(train)=0.700 | SR(target_eval)=0.860 | best_SR(target)=0.960 | EvalRet(target)=193.1 | EvalDV(target)=0.96 | Return=174.07 | Len=252.4 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1250/3000 [PPO]         | SR(train)=0.580 | SR(target_eval)=0.760 | best_SR(target)=0.960 | EvalRet(target)=182.0 | EvalDV(target)=0.95 | Return=165.71 | Len=268.4 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1275/3000 [PPO]         | SR(train)=0.860 | SR(target_eval)=0.760 | best_SR(target)=0.960 | EvalRet(target)=183.1 | EvalDV(target)=0.96 | Return=188.44 | Len=248.2 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1300/3000 [PPO]         | SR(train)=0.840 | SR(target_eval)=0.860 | best_SR(target)=0.960 | EvalRet(target)=191.9 | EvalDV(target)=0.93 | Return=188.22 | Len=248.0 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1325/3000 [PPO]         | SR(train)=0.720 | SR(target_eval)=0.820 | best_SR(target)=0.960 | EvalRet(target)=185.3 | EvalDV(target)=0.92 | Return=178.75 | Len=255.5 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1350/3000 [PPO]         | SR(train)=0.760 | SR(target_eval)=0.800 | best_SR(target)=0.960 | EvalRet(target)=183.8 | EvalDV(target)=0.92 | Return=181.84 | Len=249.8 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1375/3000 [PPO]         | SR(train)=0.660 | SR(target_eval)=0.740 | best_SR(target)=0.960 | EvalRet(target)=184.5 | EvalDV(target)=1.00 | Return=173.26 | Len=262.3 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1400/3000 [PPO]         | SR(train)=0.800 | SR(target_eval)=0.740 | best_SR(target)=0.960 | EvalRet(target)=183.2 | EvalDV(target)=1.00 | Return=184.73 | Len=254.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1425/3000 [PPO]         | SR(train)=0.560 | SR(target_eval)=0.740 | best_SR(target)=0.960 | EvalRet(target)=178.1 | EvalDV(target)=0.94 | Return=161.27 | Len=268.8 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1450/3000 [PPO]         | SR(train)=0.700 | SR(target_eval)=0.740 | best_SR(target)=0.960 | EvalRet(target)=180.4 | EvalDV(target)=0.95 | Return=178.98 | Len=256.6 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1475/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.780 | best_SR(target)=0.960 | EvalRet(target)=185.5 | EvalDV(target)=0.96 | Return=185.57 | Len=255.1 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1500/3000 [PPO]         | SR(train)=0.660 | SR(target_eval)=0.840 | best_SR(target)=0.960 | EvalRet(target)=187.9 | EvalDV(target)=0.92 | Return=171.11 | Len=260.8 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1525/3000 [PPO]         | SR(train)=0.860 | SR(target_eval)=0.920 | best_SR(target)=0.960 | EvalRet(target)=196.3 | EvalDV(target)=0.89 | Return=191.49 | Len=245.2 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1550/3000 [PPO]         | SR(train)=0.740 | SR(target_eval)=0.740 | best_SR(target)=0.960 | EvalRet(target)=179.5 | EvalDV(target)=0.93 | Return=179.81 | Len=263.3 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1575/3000 [PPO]         | SR(train)=0.700 | SR(target_eval)=0.840 | best_SR(target)=0.960 | EvalRet(target)=190.9 | EvalDV(target)=0.94 | Return=173.46 | Len=258.0 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1600/3000 [PPO]         | SR(train)=0.760 | SR(target_eval)=0.840 | best_SR(target)=0.960 | EvalRet(target)=192.3 | EvalDV(target)=0.96 | Return=178.70 | Len=248.8 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1625/3000 [PPO]         | SR(train)=0.920 | SR(target_eval)=0.860 | best_SR(target)=0.960 | EvalRet(target)=193.0 | EvalDV(target)=0.93 | Return=196.39 | Len=240.0 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1650/3000 [PPO]         | SR(train)=0.820 | SR(target_eval)=0.760 | best_SR(target)=0.960 | EvalRet(target)=178.6 | EvalDV(target)=0.90 | Return=186.76 | Len=249.6 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1675/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.900 | best_SR(target)=0.960 | EvalRet(target)=192.3 | EvalDV(target)=0.89 | Return=186.24 | Len=251.3 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1700/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.840 | best_SR(target)=0.960 | EvalRet(target)=189.1 | EvalDV(target)=0.93 | Return=187.31 | Len=254.1 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1725/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.840 | best_SR(target)=0.960 | EvalRet(target)=189.9 | EvalDV(target)=0.94 | Return=185.15 | Len=251.5 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1750/3000 [PPO]         | SR(train)=0.800 | SR(target_eval)=0.840 | best_SR(target)=0.960 | EvalRet(target)=187.8 | EvalDV(target)=0.90 | Return=182.78 | Len=253.4 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1775/3000 [PPO]         | SR(train)=0.820 | SR(target_eval)=0.900 | best_SR(target)=0.960 | EvalRet(target)=194.6 | EvalDV(target)=0.91 | Return=186.22 | Len=251.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1800/3000 [PPO]         | SR(train)=0.800 | SR(target_eval)=0.840 | best_SR(target)=0.960 | EvalRet(target)=189.1 | EvalDV(target)=0.93 | Return=184.81 | Len=258.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1825/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.880 | best_SR(target)=0.960 | EvalRet(target)=190.5 | EvalDV(target)=0.88 | Return=182.84 | Len=251.8 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1850/3000 [PPO]         | SR(train)=0.860 | SR(target_eval)=0.880 | best_SR(target)=0.960 | EvalRet(target)=191.4 | EvalDV(target)=0.89 | Return=192.16 | Len=251.9 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1875/3000 [PPO]         | SR(train)=0.840 | SR(target_eval)=0.920 | best_SR(target)=0.960 | EvalRet(target)=199.4 | EvalDV(target)=0.95 | Return=188.58 | Len=244.3 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1900/3000 [PPO]         | SR(train)=0.880 | SR(target_eval)=0.940 | best_SR(target)=0.960 | EvalRet(target)=203.1 | EvalDV(target)=0.97 | Return=192.70 | Len=243.6 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1925/3000 [PPO]         | SR(train)=0.860 | SR(target_eval)=0.860 | best_SR(target)=0.960 | EvalRet(target)=190.6 | EvalDV(target)=0.93 | Return=191.89 | Len=249.5 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1950/3000 [PPO]         | SR(train)=0.720 | SR(target_eval)=0.860 | best_SR(target)=0.960 | EvalRet(target)=191.6 | EvalDV(target)=0.94 | Return=177.17 | Len=251.1 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 1975/3000 [PPO]         | SR(train)=0.820 | SR(target_eval)=0.800 | best_SR(target)=0.960 | EvalRet(target)=188.5 | EvalDV(target)=0.99 | Return=188.75 | Len=249.3 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2000/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.860 | best_SR(target)=0.960 | EvalRet(target)=192.0 | EvalDV(target)=0.94 | Return=183.55 | Len=250.9 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2025/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.860 | best_SR(target)=0.960 | EvalRet(target)=190.1 | EvalDV(target)=0.91 | Return=187.13 | Len=256.8 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2050/3000 [PPO]         | SR(train)=0.820 | SR(target_eval)=0.800 | best_SR(target)=0.960 | EvalRet(target)=184.2 | EvalDV(target)=0.91 | Return=186.70 | Len=255.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2075/3000 [PPO]         | SR(train)=0.880 | SR(target_eval)=0.900 | best_SR(target)=0.960 | EvalRet(target)=196.7 | EvalDV(target)=0.94 | Return=196.36 | Len=246.5 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2100/3000 [PPO]         | SR(train)=0.840 | SR(target_eval)=0.840 | best_SR(target)=0.960 | EvalRet(target)=192.3 | EvalDV(target)=0.96 | Return=187.48 | Len=244.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2125/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.820 | best_SR(target)=0.960 | EvalRet(target)=188.8 | EvalDV(target)=0.94 | Return=181.81 | Len=251.5 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2150/3000 [PPO]         | SR(train)=0.700 | SR(target_eval)=0.840 | best_SR(target)=0.960 | EvalRet(target)=190.0 | EvalDV(target)=0.94 | Return=176.54 | Len=253.5 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2175/3000 [PPO]         | SR(train)=0.740 | SR(target_eval)=0.720 | best_SR(target)=0.960 | EvalRet(target)=180.1 | EvalDV(target)=0.98 | Return=181.37 | Len=253.0 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2200/3000 [PPO]         | SR(train)=0.680 | SR(target_eval)=0.680 | best_SR(target)=0.960 | EvalRet(target)=173.3 | EvalDV(target)=0.96 | Return=171.06 | Len=253.4 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2225/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.780 | best_SR(target)=0.960 | EvalRet(target)=180.3 | EvalDV(target)=0.91 | Return=183.67 | Len=257.5 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2250/3000 [PPO]         | SR(train)=0.740 | SR(target_eval)=0.840 | best_SR(target)=0.960 | EvalRet(target)=188.9 | EvalDV(target)=0.94 | Return=178.21 | Len=258.3 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2275/3000 [PPO]         | SR(train)=0.700 | SR(target_eval)=0.840 | best_SR(target)=0.960 | EvalRet(target)=191.0 | EvalDV(target)=0.98 | Return=175.45 | Len=254.2 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2300/3000 [PPO]         | SR(train)=0.800 | SR(target_eval)=0.760 | best_SR(target)=0.960 | EvalRet(target)=183.6 | EvalDV(target)=0.99 | Return=188.25 | Len=249.1 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2325/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.800 | best_SR(target)=0.960 | EvalRet(target)=186.3 | EvalDV(target)=0.96 | Return=181.54 | Len=244.3 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2350/3000 [PPO]         | SR(train)=0.800 | SR(target_eval)=0.920 | best_SR(target)=0.960 | EvalRet(target)=193.5 | EvalDV(target)=0.89 | Return=185.02 | Len=249.9 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2375/3000 [PPO]         | SR(train)=0.660 | SR(target_eval)=0.840 | best_SR(target)=0.960 | EvalRet(target)=186.5 | EvalDV(target)=0.92 | Return=171.08 | Len=256.9 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2400/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.800 | best_SR(target)=0.960 | EvalRet(target)=185.4 | EvalDV(target)=0.95 | Return=184.11 | Len=255.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2425/3000 [PPO]         | SR(train)=0.860 | SR(target_eval)=0.800 | best_SR(target)=0.960 | EvalRet(target)=184.4 | EvalDV(target)=0.94 | Return=189.30 | Len=248.2 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2450/3000 [PPO]         | SR(train)=0.820 | SR(target_eval)=0.860 | best_SR(target)=0.960 | EvalRet(target)=189.0 | EvalDV(target)=0.91 | Return=190.68 | Len=257.4 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2475/3000 [PPO]         | SR(train)=0.740 | SR(target_eval)=0.840 | best_SR(target)=0.960 | EvalRet(target)=187.8 | EvalDV(target)=0.92 | Return=178.86 | Len=256.5 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2500/3000 [PPO]         | SR(train)=0.660 | SR(target_eval)=0.800 | best_SR(target)=0.960 | EvalRet(target)=185.0 | EvalDV(target)=0.94 | Return=172.83 | Len=263.4 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2525/3000 [PPO]         | SR(train)=0.760 | SR(target_eval)=0.860 | best_SR(target)=0.960 | EvalRet(target)=190.4 | EvalDV(target)=0.93 | Return=181.40 | Len=254.0 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2550/3000 [PPO]         | SR(train)=0.760 | SR(target_eval)=0.860 | best_SR(target)=0.960 | EvalRet(target)=192.1 | EvalDV(target)=0.95 | Return=181.17 | Len=250.8 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2575/3000 [PPO]         | SR(train)=0.920 | SR(target_eval)=0.880 | best_SR(target)=0.960 | EvalRet(target)=195.9 | EvalDV(target)=0.97 | Return=198.04 | Len=244.4 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2600/3000 [PPO]         | SR(train)=0.680 | SR(target_eval)=0.800 | best_SR(target)=0.960 | EvalRet(target)=188.1 | EvalDV(target)=1.00 | Return=175.14 | Len=263.0 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2625/3000 [PPO]         | SR(train)=0.800 | SR(target_eval)=0.800 | best_SR(target)=0.960 | EvalRet(target)=187.4 | EvalDV(target)=0.99 | Return=185.67 | Len=250.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2650/3000 [PPO]         | SR(train)=0.740 | SR(target_eval)=0.800 | best_SR(target)=0.960 | EvalRet(target)=184.7 | EvalDV(target)=0.95 | Return=182.22 | Len=256.9 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2675/3000 [PPO]         | SR(train)=0.660 | SR(target_eval)=0.800 | best_SR(target)=0.960 | EvalRet(target)=184.4 | EvalDV(target)=0.93 | Return=169.95 | Len=253.0 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2700/3000 [PPO]         | SR(train)=0.800 | SR(target_eval)=0.840 | best_SR(target)=0.960 | EvalRet(target)=191.0 | EvalDV(target)=0.96 | Return=187.11 | Len=250.1 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2725/3000 [PPO]         | SR(train)=0.720 | SR(target_eval)=0.820 | best_SR(target)=0.960 | EvalRet(target)=189.0 | EvalDV(target)=0.97 | Return=175.72 | Len=253.0 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2750/3000 [PPO]         | SR(train)=0.820 | SR(target_eval)=0.740 | best_SR(target)=0.960 | EvalRet(target)=180.9 | EvalDV(target)=0.98 | Return=186.14 | Len=246.4 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2775/3000 [PPO]         | SR(train)=0.800 | SR(target_eval)=0.560 | best_SR(target)=0.960 | EvalRet(target)=164.3 | EvalDV(target)=1.01 | Return=184.81 | Len=249.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2800/3000 [PPO]         | SR(train)=0.700 | SR(target_eval)=0.640 | best_SR(target)=0.960 | EvalRet(target)=171.0 | EvalDV(target)=0.98 | Return=173.32 | Len=260.1 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2825/3000 [PPO]         | SR(train)=0.740 | SR(target_eval)=0.780 | best_SR(target)=0.960 | EvalRet(target)=184.1 | EvalDV(target)=0.96 | Return=182.12 | Len=255.5 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2850/3000 [PPO]         | SR(train)=0.780 | SR(target_eval)=0.760 | best_SR(target)=0.960 | EvalRet(target)=181.9 | EvalDV(target)=0.96 | Return=184.21 | Len=252.2 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2875/3000 [PPO]         | SR(train)=0.680 | SR(target_eval)=0.820 | best_SR(target)=0.960 | EvalRet(target)=183.5 | EvalDV(target)=0.90 | Return=174.32 | Len=260.5 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2900/3000 [PPO]         | SR(train)=0.640 | SR(target_eval)=0.580 | best_SR(target)=0.960 | EvalRet(target)=157.5 | EvalDV(target)=0.90 | Return=168.42 | Len=264.4 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2925/3000 [PPO]         | SR(train)=0.700 | SR(target_eval)=0.680 | best_SR(target)=0.960 | EvalRet(target)=172.0 | EvalDV(target)=0.95 | Return=176.87 | Len=254.3 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2950/3000 [PPO]         | SR(train)=0.840 | SR(target_eval)=0.820 | best_SR(target)=0.960 | EvalRet(target)=185.3 | EvalDV(target)=0.92 | Return=186.32 | Len=250.1 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 2975/3000 [PPO]         | SR(train)=0.740 | SR(target_eval)=0.700 | best_SR(target)=0.960 | EvalRet(target)=173.5 | EvalDV(target)=0.94 | Return=179.73 | Len=256.6 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Update 3000/3000 [PPO]         | SR(train)=0.820 | SR(target_eval)=0.760 | best_SR(target)=0.960 | EvalRet(target)=182.9 | EvalDV(target)=0.97 | Return=187.20 | Len=247.7 | alpha=1.00 | offset_max=35.0 | tol=(1.0m,0.05m/s)
+Training complete. Outputs saved to: /Users/onuraytekn977/Desktop/mech633_marl_rpo_project_v16 2/outputs/mappo_rpo_v20_run13
+Best checkpoint: /Users/onuraytekn977/Desktop/mech633_marl_rpo_project_v16 2/outputs/mappo_rpo_v20_run13/checkpoints/policy_best.pt | SR=0.960 | mean_return=197.63 | mean_dv_proxy=0.86

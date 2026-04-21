@@ -1,0 +1,20 @@
+# Core scientific stack
+numpy>=1.23
+scipy>=1.10
+
+# RL + environment
+gymnasium>=0.29
+
+# Deep learning
+torch>=2.0
+
+# Plotting + logging
+matplotlib>=3.6
+pandas>=2.0
+tqdm>=4.66
+tensorboard>=2.14
+
+# Optional quality-of-life 
+rich>=13.0
+
+
